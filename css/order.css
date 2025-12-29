@@ -1,0 +1,124 @@
+/* start global rules */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+:root {
+    --dark-bg: #090A10;
+    --card-bg: #1f1f1f;
+    --soft-bg: #36363666;
+    --bgColor: rgb(7 7 7/0.9);
+    --mainColor: #fff;
+    --bt-color: #DEC700;
+    --main-transition: .3s;
+    --padding-section: 60px;
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: var(--mainColor);
+}
+body {
+    color: var(--mainColor);
+    font-family: "Roboto Condensed", sans-serif;
+    overflow-x: hidden;
+}
+.container {
+    padding: 0 15px;
+    margin: 0 auto;
+}
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+    }
+}
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }
+}
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+    }
+}
+/* end global rules */
+.order {
+    background-color: #000;
+    padding: 20px 0 ;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.order h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 32px;
+    color: var(--bt-color);
+}
+form {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: 10px;
+}
+.input-box {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.input-box label {
+    margin-bottom: 5px;
+    font-weight: 300;
+}
+.input-box input,
+.input-box textarea,
+.input-box select {
+    background-color: transparent;
+    border: 1px solid #555;
+    padding: 10px;
+    color: #fff;
+    border-radius: 5px;
+    transition: var(--main-transition);
+    -webkit-transition: var(--main-transition);
+    -moz-transition: var(--main-transition);
+    -ms-transition: var(--main-transition);
+    -o-transition: var(--main-transition);
+}
+.input-box select option {
+    background-color: #000;
+}
+.input-box textarea {
+    resize: none;
+    height: 80px;
+}
+.input-box input:focus,
+.input-box textarea:focus,
+.input-box select:focus {
+    outline: none;
+    border-color: var(--bt-color);
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--bt-color);
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--main-transition);
+    -webkit-transition: var(--main-transition);
+    -moz-transition: var(--main-transition);
+    -ms-transition: var(--main-transition);
+    -o-transition: var(--main-transition);
+}
+
+button:hover {
+    background-color: #fff;
+    color: var(--bt-color);
+}
